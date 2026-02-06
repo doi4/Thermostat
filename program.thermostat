@@ -1,0 +1,15 @@
+start
+set current temperature 63
+set desired temperature 68
+get current temperature
+set current humidity 40
+set desired humidity 50
+get desired humidity
+status
+set desired temperature 53
+status
+set desired humidity 30
+status
+stop
+set current temperature 63
+stop
